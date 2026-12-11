@@ -25,9 +25,9 @@ jobs:
       max-parallel: 2
       matrix:
         include:
-          - client: micro1
-            state_file: alerted_posts_micro1.json
-          # Krea, Wron AI, FOMO and Tab are paused; to resume, add back:
+          # Krea, Wron AI, FOMO, Tab and micro1 are paused; to resume, add back:
+          #   - client: micro1
+          #     state_file: alerted_posts_micro1.json
           #   - client: tab
           #     state_file: alerted_posts_tab.json
           #   - client: krea
